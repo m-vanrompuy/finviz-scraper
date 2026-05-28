@@ -27,26 +27,31 @@ TABS = {
     "1W":  "https://finviz.com/screener.ashx?v=141&f=cap_small&o=-perf1w",
     "1W2": "https://finviz.com/screener.ashx?v=141&f=cap_mid&o=-perf1w",
     "1W3": "https://finviz.com/screener.ashx?v=141&f=cap_large&o=-perf1w",
+    "1W4": "https://finviz.com/screener?v=141&f=cap_mega&o=-perf1w",
 
     # --- 1 Month ---
     "1M":  "https://finviz.com/screener.ashx?v=141&f=cap_small&o=-perf4w",
     "1M2": "https://finviz.com/screener.ashx?v=141&f=cap_mid&o=-perf4w",
     "1M3": "https://finviz.com/screener.ashx?v=141&f=cap_large&o=-perf4w",
+    "1M4": "https://finviz.com/screener?v=141&f=cap_mega&o=-perf4w",
 
     # --- 1 Kwartaal (3 maanden) ---
     "3M":  "https://finviz.com/screener.ashx?v=141&f=cap_small&o=-perf13w",
     "3M2": "https://finviz.com/screener.ashx?v=141&f=cap_mid&o=-perf13w",
     "3M3": "https://finviz.com/screener.ashx?v=141&f=cap_large&o=-perf13w",
+    "3M4": "https://finviz.com/screener?v=141&f=cap_mega&o=-perf13w",
 
     # --- Half year (6 maanden) ---
     "6M":  "https://finviz.com/screener.ashx?v=141&f=cap_small&o=-perf26w",
     "6M2": "https://finviz.com/screener.ashx?v=141&f=cap_mid&o=-perf26w",
     "6M3": "https://finviz.com/screener.ashx?v=141&f=cap_large&o=-perf26w",
+    "6M4": "https://finviz.com/screener?v=141&f=cap_mega&o=-perf26w",
 
     # --- 1 Jaar ---
     "1Y":  "https://finviz.com/screener.ashx?v=141&f=cap_small&o=-perf52w",
     "1Y2": "https://finviz.com/screener.ashx?v=141&f=cap_mid&o=-perf52w",
     "1Y3": "https://finviz.com/screener.ashx?v=141&f=cap_large&o=-perf52w",
+    "1Y4": "https://finviz.com/screener?v=141&f=cap_mega&o=-perf52w",
 }
 
 TOP_N = 20  # hoeveel tickers per tab
